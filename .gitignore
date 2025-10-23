@@ -1,0 +1,12 @@
+abs2und/abs2und
+abs2und/sym2und
+base-ldplugin/base-ldplugin.a
+base-ldplugin/base-ldplugin.o
+base-ldplugin/cmdline.o
+base-ldplugin/elfmap.o
+dynappend/dynappend
+normrelocs/normrelocs
+xwrap-ldplugin/normrelocs.o
+xwrap-ldplugin/xwrap-ldplugin.a
+xwrap-ldplugin/xwrap-ldplugin.o
+xwrap-ldplugin/xwrap-ldplugin.so
